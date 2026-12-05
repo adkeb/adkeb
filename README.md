@@ -2,6 +2,8 @@
 
 Software developer building **AI agent tooling**, **MCP bridges**, and **multimodal local-first systems**.
 
+[![X](https://img.shields.io/badge/X-@mVjqikIYQH28304-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mVjqikIYQH28304)
+
 ---
 
 ### Selected Projects
